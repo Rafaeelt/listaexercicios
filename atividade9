@@ -1,0 +1,6 @@
+salario = float(input("Digite o salário do funcionário: R$ "))
+
+if salario < 2000:
+    print("Pode receber auxílio")
+else:
+    print("Não recebe auxílio")

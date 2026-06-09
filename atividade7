@@ -1,0 +1,6 @@
+senha = input("Digite a senha: ")
+
+if senha == "2025":
+    print("Senha correta")
+else:
+    print("Senha incorreta")
